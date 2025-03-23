@@ -5,54 +5,54 @@ Certainly! Here's a handy list of common mathematical symbols and how you can re
 ### Basic Operators
 | **Symbol**   | **LaTeX Syntax**        | **Rendered Output** |
 |--------------|-------------------------|----------------------|
-| Addition     | `+`                    | \(+\)               |
-| Subtraction  | `-`                    | \(-\)               |
-| Multiplication | `\times`            | \(\times\)          |
-| Division     | `\div`                 | \(\div\)            |
+| Addition     | `+`                    | $+$                 |
+| Subtraction  | `-`                    | $-$                 |
+| Multiplication | `\times`             | $\times$            |
+| Division     | `\div`                 | $\div$              |
 
 ### Comparison Symbols
 | **Symbol**   | **LaTeX Syntax**        | **Rendered Output** |
 |--------------|-------------------------|----------------------|
-| Equals       | `=`                    | \(=\)               |
-| Not Equals   | `\neq`                 | \(\neq\)            |
-| Less Than    | `<`                    | \(<\)               |
-| Greater Than | `>`                    | \(>\)               |
+| Equals       | `=`                    | $=$               |
+| Not Equals   | `\neq`                 | $\neq$            |
+| Less Than    | `<`                    | $<$               |
+| Greater Than | `>`                    | $>$               |
 
 ### Set Theory and Logical Operators
 | **Symbol**        | **LaTeX Syntax** | **Rendered Output** |
 |-------------------|------------------|----------------------|
-| Element of       | `\in`            | \(\in\)             |
-| Not Element of   | `\notin`         | \(\notin\)          |
-| Subset           | `\subset`        | \(\subset\)         |
-| Superset         | `\supset`        | \(\supset\)         |
+| Element of       | `\in`            | $\in$               |
+| Not Element of   | `\notin`         | $\notin$            |
+| Subset           | `\subset`        | $\subset$           |
+| Superset         | `\supset`        | $\supset$           |
 
 ### Greek Letters
 | **Letter**   | **LaTeX Syntax** | **Rendered Output** |
 |--------------|------------------|----------------------|
-| Alpha        | `\alpha`         | \(\alpha\)          |
-| Beta         | `\beta`          | \(\beta\)           |
-| Gamma        | `\gamma`         | \(\gamma\)          |
-| Delta        | `\delta`         | \(\delta\)          |
+| Alpha        | `\alpha`         | $\alpha$            |
+| Beta         | `\beta`          | $\beta$             |
+| Gamma        | `\gamma`         | $\gamma$            |
+| Delta        | `\delta`         | $\delta$            |
 
 ### Miscellaneous Symbols
 | **Symbol**        | **LaTeX Syntax** | **Rendered Output** |
 |-------------------|------------------|----------------------|
-| Infinity          | `\infty`        | \(\infty\)          |
-| Square Root       | `\sqrt{x}`      | \(\sqrt{x}\)        |
-| Integral          | `\int`          | \(\int\)            |
-| Partial Derivative | `\partial`     | \(\partial\)        |
+| Infinity          | `\infty`        | $\infty$          |
+| Square Root       | `\sqrt{x}`      | $\sqrt{x}$        |
+| Integral          | `\int`          | $\int$            |
+| Partial Derivative | `\partial`     | $\partial$        |
 
 To render these symbols in Markdown, use a math block with double dollar signs (`$$`) for equations or single dollar signs (`$`) for inline math. For example:
 
 ```markdown
-Inline: \(x^2 + y^2 = z^2\)
+Inline: $x^2 + y^2 = z^2$
 Block: $$x^2 + y^2 = z^2$$
 ```
 
 Let me know if you'd like more advanced symbols or tips for LaTeX in Markdown! 😊
 
 >## Slight Adjustment
->This Markdown text wrapper didn't work for me `\(x^2 + y^2 = 9\)` so I used `$x^2 + y^2 = 9$` instead, and then it did work:
+>This Markdown text wrapper `\(x^2 + y^2 = 9\)` didn't work for me, so I used `$x^2 + y^2 = 9$` instead, and then it did work:
 
 >>$x^2 + y^2 = 9$
 
@@ -63,9 +63,9 @@ To write the "plus/minus" symbol (\(\pm\)) in Markdown using LaTeX, you can use 
 
 - For **inline math**, wrap the LaTeX code in single dollar signs:
   ```markdown
-  \( \pm \)
+  $ \pm $
   ```
-  This will display as \( \pm \).
+  This will display as $ \pm  $.
 
 - For a **block equation**, wrap the LaTeX code in double dollar signs:
   ```markdown
@@ -95,7 +95,7 @@ $$
 - Wrapping the numerator with parentheses: `(\text{...})` ensures it is enclosed properly.
 
 ### Example in Action:
-If the numerator is something like \(x^2 + 3x - 1\) and the denominator is \(2x + 5\), the Markdown would look like this:
+If the numerator is something like $x^2 + 3x - 1$ and the denominator is $2x + 5$, the Markdown would look like this:
 
 ```markdown
 $$
@@ -126,9 +126,9 @@ ax^2 + bx + c = 0
 $$
 
 Here’s how the formula works:
-- **\(a\)** is the coefficient of \(x^2\).
-- **\(b\)** is the coefficient of \(x\).
-- **\(c\)** is the constant term.
-- The term under the square root, \(b^2 - 4ac\), is called the **discriminant**, and it determines the nature of the roots (real, imaginary, distinct, or equal).
+- **$a$** is the coefficient of $x^2$.
+- **$b$** is the coefficient of $x$.
+- **$c$** is the constant term.
+- The term under the square root, $b^2 - 4ac$, is called the **discriminant**, and it determines the nature of the roots (real, imaginary, distinct, or equal).
 
 It's an incredibly useful tool in algebra! Let me know if you'd like me to dive deeper into how to use it or its applications. 😊
