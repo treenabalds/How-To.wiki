@@ -51,7 +51,9 @@ Block: $$x^2 + y^2 = z^2$$
 
 Let me know if you'd like more advanced symbols or tips for LaTeX in Markdown! 😊
 
-## How do you do +/- in Markdown?
+
+
+##How do you do +/- in Markdown?
 
 To write the "plus/minus" symbol (\(\pm\)) in Markdown using LaTeX, you can use the following syntax:
 
