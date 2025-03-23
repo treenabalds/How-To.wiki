@@ -1,4 +1,4 @@
-## Copilot, is it possible to access the wiki of a repository you've cloned from the vs code file of that repository on your desktop?
+## Copilot, is it possible to access the wiki of a repository you've cloned from the VS Code file of that repository on your desktop?
 
 No, the wiki of a repository you've cloned is not accessible directly through the Visual Studio Code files on your desktop. The wiki is a separate feature of GitHub that's stored on its own dedicated repository linked to the main one. When you clone the main repository, you only download its files and folders—not the associated wiki.
 
