@@ -1,4 +1,4 @@
-## Do I follow the same procedure as [creating README files](https://github.com/treenabalds/How-To/wiki/Creating-a-README-from-GitHub-Desktop) to create other types of text files for documentation purposes?
+## Do I follow the same procedure as creating README files to create other types of text files for documentation purposes?
 
 Absolutely! The process for creating other types of text files for documentation—such as `CONTRIBUTING.md`, `LICENSE.md`, or custom documentation like `GUIDE.txt` or `NOTES.md`—is quite similar to creating a README file. Here’s a quick guide:
 
