@@ -132,3 +132,8 @@ Here’s how the formula works:
 - The term under the square root, $b^2 - 4ac$, is called the **discriminant**, and it determines the nature of the roots (real, imaginary, distinct, or equal).
 
 It's an incredibly useful tool in algebra! Let me know if you'd like me to dive deeper into how to use it or its applications. 😊
+
+## Here's a great resource for math notation in Markdown.
+[Markdown Mathematics Resource](https://www.upyesp.org/posts/makrdown-vscode-math-notation/)
+
+Copilot didn't help with this one. The writer is called [upyesp](https://www.upyesp.org) 
